@@ -33,7 +33,7 @@ SQL Server (T-SQL) ilişkisel veritabanı tasarımı ve C# Windows Forms arayüz
 ![Listeleme İşlemi](screenshots/07_listele.png.png)
 
 ### En Çok Okuyan Üye Raporu
-![En Çok Okuyan Üye Raporu](screenshots/09_en_cok_okuyan_uye.png)
+![En Çok Okuyan Üye Raporu](screenshots/09_en_cok_okuyan_uye.png.png)
 
 ## Çalıştırma Adımları
 1. `sql/` klasöründeki SQL scriptlerini SSMS'te çalıştırarak veritabanı nesnelerini oluşturun.
