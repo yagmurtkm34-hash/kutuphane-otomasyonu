@@ -39,4 +39,3 @@ SQL Server (T-SQL) ilişkisel veritabanı tasarımı ve C# Windows Forms arayüz
 1. `sql/` klasöründeki SQL scriptlerini SSMS'te çalıştırarak veritabanı nesnelerini oluşturun.
 2. `csharp/` klasöründeki C# kodlarını/projesini Visual Studio'da açıp `connectionString` değerini kontrol edin.
 3. Uygulamayı `F5` ile çalıştırın.
-sss
